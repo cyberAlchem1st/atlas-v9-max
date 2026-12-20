@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cyberalchem1st.github.io/atlas-v9-max/sitemap.xml
