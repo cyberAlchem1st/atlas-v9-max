@@ -2,7 +2,7 @@
 title: "Anexo — Voz de proprietários (A.3–A.5)"
 nav_title: "A.3–A.5 Peso, montagem, pneus"
 description: "A.3 Peso, altura, suspensão e garupa Peso: 42 kg no anúncio; revisor aponta 46 kg na V9 Max S ( a2Pkj8hYqs ), e review de dono da versão completa com…"
-order: 2
+order: 4
 ---
 ## A.3 Peso, altura, suspensão e garupa
 

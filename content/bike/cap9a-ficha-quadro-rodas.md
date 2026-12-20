@@ -11,7 +11,7 @@ O painel é a interface; a bike é o resto. Este capítulo desce do display para
 
 ## 9.1 Ficha técnica real
 
-Os números abaixo vêm do anúncio de referência desta edição e de fichas de versões equivalentes. Onde o lote muda, está marcado com VARIA. Confira sempre a etiqueta da sua unidade e a lateral do pneu.
+Os números abaixo vêm de anúncios e fichas técnicas da V9 Max e de versões equivalentes. Onde o lote muda, está marcado com VARIA. Confira sempre a etiqueta da sua unidade e a lateral do pneu.
 
 | Item | Especificação |
 |----|----|
@@ -31,7 +31,7 @@ Os números abaixo vêm do anúncio de referência desta edição e de fichas de
 | **Carregador** | 54,6 V / 2 A; carga completa em ~8–9 h (15,6 Ah) ou ~10–11 h (20 Ah) por bateria. Na V9 Max S, duas baterias = duas recargas (~20–22 h no total) |
 | **Dimensões** | ≈ 163 × 108 × 68,5 cm (L × A × P) em versões similares VARIA |
 
-V9 Max 1000 W 2026 — especificações de referência. Fontes: anúncio Mercado Livre (dez/2026) e fichas de versões similares.
+V9 Max 1000 W — especificações de referência consolidadas de fichas técnicas de varejo e versões similares.
 
 > **O peso não é detalhe**
 >

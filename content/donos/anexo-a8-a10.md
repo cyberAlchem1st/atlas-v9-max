@@ -2,7 +2,7 @@
 title: "Anexo — Voz de proprietários (A.8–A.10)"
 nav_title: "A.8–A.10 Lei, ação e checklist"
 description: "A.8 Legislação, velocidade e seguro no uso real 48 km/h muda a categoria: a versão liberada ( 48 km/h) passa a ciclomotor pela Res. 996/2023 (se ≤4 kW e…"
-order: 4
+order: 6
 ---
 ## A.8 Legislação, velocidade e seguro no uso real
 

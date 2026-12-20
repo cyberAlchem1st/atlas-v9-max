@@ -18,7 +18,7 @@ Não foram localizados relatos públicos confiáveis de proprietários que tenha
 
 ## Vale trocar a V9 Max por uma OUXI GT16 ou similar para subir melhor?
 
-Para o seu perfil (bateria única, subidas íngremes, freios hidráulicos e suspensão de qualidade), o levantamento destaca **OUXI GT16** (960 Wh, disco 200 mm, suspensão completa, 46 kg declarados), **Amyet G60** (960 Wh, pico 1500 W declarado) e, para torque em subida, **Konnan Thunder** (873,6 Wh, 1000 W, disco 160 mm) e **Honeywhale MT4** (motor central 2000 W, 998,4 Wh, mas 55 km/h e fora do limite de ciclomotor). O **HDJ G60** aparece como 960 Wh em listagens, porém a ficha oficial consultada indica 15 Ah/720 Wh. Confirme versão, preço, disponibilidade e assistência. Veja 17.2.1 e 17.7.
+Para quem prioriza bateria única, subidas íngremes, freios hidráulicos e suspensão robusta, o mercado destaca **OUXI GT16** (960 Wh, disco 200 mm, suspensão completa, 46 kg declarados), **Amyet G60** (960 Wh, pico 1500 W declarado) e, para torque em subida, **Konnan Thunder** (873,6 Wh, 1000 W, disco 160 mm) e **Honeywhale MT4** (motor central 2000 W, 998,4 Wh, mas 55 km/h e fora do limite de ciclomotor). O **HDJ G60** aparece como 960 Wh em listagens, porém a ficha oficial consultada indica 15 Ah/720 Wh. Confirme versão, preço, disponibilidade e assistência. Veja 17.2.1 e 17.7.
 
 ## Posso ligar duas baterias em paralelo?
 

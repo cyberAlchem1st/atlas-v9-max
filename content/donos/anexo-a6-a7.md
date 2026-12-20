@@ -2,7 +2,7 @@
 title: "Anexo — Voz de proprietários (A.6–A.7)"
 nav_title: "A.6–A.7 Chuva, garantia e NF"
 description: "A.6 Chuva, painel, buzina e para lama Chuva forte e alagamento não são o cenário dela: revisores e donos são unânimes em evitar chuva forte, poça e…"
-order: 3
+order: 5
 ---
 ## A.6 Chuva, painel, buzina e para-lama
 

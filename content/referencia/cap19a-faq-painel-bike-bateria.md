@@ -75,6 +75,6 @@ Dificilmente. Os 60 km são cenário ideal (25 km/h, PAS baixo, plano). A 48 km/
 
 Não. O PAS 0 desliga a assistência ao pedal, mas o acelerador pode continuar funcionando e faz o motor trabalhar sozinho — o consumo por km sobe. Para economizar, use PAS 1–2 e pedale; para consumo zero, PAS 0 sem punho.
 
-## O PDF do Gemini serve como manual do painel?
+## O manual genérico do H6C-2 serve direto para a V9 Max?
 
-Não. Ele acerta a parte conceitual (sensor de cadência, autonomia, voltagem), mas erra o mapa de menu da V9 Max: manda mexer em P10 achando que é modo de tração e em P08 achando que é limite de velocidade. Use a leitura crítica e o mapa deste guia.
+Não. Os conceitos gerais sobre sensor de cadência, consumo e tensão se aplicam, mas o mapa de menu da V9 Max é diferente do manual genérico do H6C-2: parâmetros como P08 e P10 têm funções distintas (na V9 Max, P10 gerencia e apaga cartões NFC). Veja o comparativo [Manual genérico do H6C-2 vs. V9 Max](../inicio/leitura-critica.md#critica) e o mapa de parâmetros deste guia.

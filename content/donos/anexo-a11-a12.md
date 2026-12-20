@@ -1,10 +1,10 @@
 ---
 title: "Anexo — Voz de proprietários (A.11–A.12)"
 nav_title: "A.11–A.12 Bizus e limites"
-description: "A.11 Bizus de manutenção e direção segura (para o seu perfil) Área Rotina que funciona Quando parar Pneus Conferir pressão semanalmente com medidor…"
-order: 5
+description: "Rotina prática de manutenção preventiva, pontos de parada imediata, direção segura e limites dos relatos de proprietários da V9 Max."
+order: 7
 ---
-## A.11 Bizus de manutenção e direção segura (para o seu perfil)
+## A.11 Bizus de manutenção e direção segura
 
 | Área | Rotina que funciona | Quando parar |
 |---|---|---|
@@ -32,4 +32,4 @@ order: 5
 - **YouTube (vídeos e comentários):** [A Verdade sobre a V9 MAX](https://www.youtube.com/watch?v=dXfsojGhLC0); [V9 MAX 2026 — Experiência real](https://www.youtube.com/watch?v=ed99xCRJ00M); [V9 Max S — NÃO COMPRE Antes de Saber Disso](https://www.youtube.com/watch?v=_a2Pkj8hYqs); [V9 Max S — duas baterias](https://www.youtube.com/watch?v=zSaTkAFutgQ); [V9 Max — teste real](https://www.youtube.com/watch?v=oLam4E2pHhc); [V9 Max — ficha técnica e detalhes](https://www.youtube.com/watch?v=yQq3F0oING0); [V9 Max — review sincero](https://www.youtube.com/watch?v=yLY1MhXmOzc). `[DECLARADO]` `[RELATO]`
 - **Reclame Aqui:** [reclamação de defeitos recorrentes em pneus/freio e garantia](https://www.reclameaqui.com.br/inow-bicicletas-eletricas/bicicleta-eletrica-v9-max-com-defeito-recorrente-em-pneus-e-freio-solicitando-reembolso_xydak4FLR-c51V_y/); [NF sem número de chassi](https://www.reclameaqui.com.br/exxotico/nf-sem-numero-de-chassi-da-bicicleta-eletrica-v9-max-1000w-impede-seguro-e-gera-transtornos-ao-consumidor_UTP9-jTGXptUwc4H/); [assistência e atendimento](https://www.reclameaqui.com.br/inow-bicicletas-eletricas/assistencia-tecnica-e-atendimento-muito-ruins_EvUDezem0HLZWxBC/); [página da empresa Inow](https://www.reclameaqui.com.br/empresa/inow-bicicletas-eletricas/). `[RELATO]`
 - **Reviews:** [Vitale Mobilidade — V9 Max vale a pena?](https://vitalemobilidade.com/conteudos/v9-max-vale-a-pena-o-que-conferir-antes-de-comprar); [TopSuperOfertas — Urbikes V9 Max 1000 W](https://topsuperofertas.com/v9-max-1000w-vale-a-pena/); [Eletricos Urbanos — review 2026](https://eletricosurbanos.com.br/bike-eletrica-v9-max-review/); [Emove Brasil — V9 Max](https://emovebrasil.com.br/bike-eletrica-v9-max-1000w-review/); [Inova Leo — review](https://inovaleo.com/2026/09/03/v9-max-vale-a-pena-review-da-bicicleta-eletrica-de-1000w/). `[DECLARADO / afiliado em parte]`
-- **Limites:** relatos são anedóticos; anúncios e reviews mudam; capacidade de bateria, lote de pneu, versão do H6C-2 e montagem variam. O bikedefato.com.br bloqueou acesso automatizado na consulta (403); não foi usado como fonte direta. Valores de peso/autonomia de reviews divergem (37, 42, 46, ~48 kg; 30–120 km) porque medem versões, acessórios e métodos diferentes — confie na unidade e no teste da sua rota. `[CUIDADO]`
+- **Limites:** relatos são anedóticos; anúncios e reviews mudam; capacidade de bateria, lote de pneu, versão do H6C-2 e montagem variam. Valores de peso e autonomia de reviews divergem (37, 42, 46, ~48 kg; 30–120 km) porque medem versões, acessórios e métodos diferentes — confie na sua unidade e no teste real da rota. `[CUIDADO]`

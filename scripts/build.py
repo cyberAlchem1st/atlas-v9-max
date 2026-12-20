@@ -460,8 +460,7 @@ def build(serve: bool = False, check_only: bool = False):
     site_data = {
         "name": SITE_NAME,
         "tagline": SITE_TAGLINE,
-        "version": "1.0.0",
-        "guideVersion": "2.3",
+        "version": "2.0.0",
         "generated": date.today().isoformat(),
         "repo": REPO_URL,
         "url": SITE_URL,

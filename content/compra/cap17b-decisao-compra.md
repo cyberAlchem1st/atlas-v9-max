@@ -51,9 +51,9 @@ order: 2
 | **Conformidade legal** | Manter 32 km/h e medir largura/entre-eixos; ou registrar como ciclomotor se optar por 48 km/h (≤4 kW e ≤50 km/h). |
 | **Uso com garupa frequente** | Bike com quadro/rodas para carga; a V9 Max aguenta 150 kg, mas sofre. |
 
-## 17.7 Veredito para o seu perfil
+## 17.7 Síntese para uso urbano com subidas íngremes
 
-Perfil considerado: V9 Max desbloqueada a até 48 km/h, uso urbano em Santo André/SP com subidas íngremes de volta para casa, preferência por **bateria única**, valorizando freios hidráulicos, suspensão e qualidade geral — e sem trocar de estilo *fat/dirt*. Todos os dados são declarados por vendedores/fabricantes em dez/2026; confirme preço, versão e assistência.
+Cenário de referência: uso urbano em relevo acidentado com subidas íngremes, preferência por **bateria única**, valorizando freios hidráulicos, suspensão e qualidade geral — mantendo o estilo *fat/dirt*. Todos os dados abaixo são declarados por vendedores/fabricantes; confirme preço, versão e assistência antes de fechar.
 
 - **Upgrade mais equilibrado no estilo:** **OUXI GT16** — 960 Wh em bateria única, freio hidráulico com disco de 200 mm, suspensão completa e quadro de aço (46 kg declarados). É o pacote que mais atende “mais autonomia + subida + qualidade” sem partir para bateria dupla; verifique a divergência de pneu 16 × 3,0 vs 20 × 3,0 e a velocidade real (declarada 32 km/h).
 - **Alternativa direta:** **Amyet G60** (960 Wh, pico 1500 W declarado, suspensão dupla). Para **força de subida**, **Konnan Thunder** (873,6 Wh, 1000 W, disco 160 mm) e **Honeywhale MT4** (motor central 2000 W, 998,4 Wh, inclinação declarada de 30°, ~50 km de autonomia) são as candidatas; a MT4, porém, está fora do limite de 50 km/h e do teto de potência de ciclomotor.
@@ -62,4 +62,4 @@ Perfil considerado: V9 Max desbloqueada a até 48 km/h, uso urbano em Santo Andr
 - **Audax Furion+:** 1.170 Wh com Shimano 630 Wh + extensor 540 Wh, EP6/EP8 e 85 Nm; é MTB de carbono, não *fat* urbana. Entra se qualidade e assistência valerem mais que o formato.
 - **Trocar a bateria da V9 Max para 20 Ah:** [NÃO CONFIRMADO]. Existe versão de fábrica com uma 20 Ah; a V9 Max S usa duas 20 Ah (40 Ah). Não há relato público confiável de troca 15,6 → 20 Ah na V9 Max comum. Para mais autonomia com segurança, a **segunda bateria com troca** (14.8) é mais previsível; ou comprar a versão de fábrica adequada.
 - **Se o foco é chegar aos 60 km de autonomia:** a V9 Max comum chega perto a 25–32 km/h com PAS 1–2 e pedalando; a versão de 20 Ah e a V9 Max S prolongam a faixa, mas a 48 km/h nenhuma 15,6 Ah entrega 60 km.
-- **Antes de qualquer compra:** confirme preço, disponibilidade, assistência na Grande ABC, nota/garantia e teste em ladeira real. Especificações do levantamento são declaradas pelos vendedores.
+- **Antes de qualquer compra:** confirme preço, disponibilidade, assistência técnica na sua região, nota/garantia e faça teste em ladeira real. Especificações de mercado são declaradas pelos vendedores.

@@ -1,13 +1,13 @@
 ---
 title: "22. Segurança no trânsito — princípios, vias e cruzamentos"
 nav_title: "22. Trânsito — princípios e vias"
-description: "Santo André tem relevo acidentado, ruas estreitas, asfalto ruim e trânsito intenso de dia e à noite. Uma V9 Max desbloqueada a 48 km/h é rápida para o…"
+description: "Princípios de direção defensiva, posicionamento por tipo de via e leitura de cruzamentos para rodar com segurança de V9 Max no trânsito urbano."
 order: 2
 ---
 <a id="cap22"></a>
 
 
-Santo André tem relevo acidentado, ruas estreitas, asfalto ruim e trânsito intenso de dia e à noite. Uma V9 Max desbloqueada a 48 km/h é rápida para o trânsito local — e invisível para quem não espera algo dessa velocidade entre carros. Este capítulo é prático: posicionamento, cruzamentos, chuva, noite e subidas, pensados para voltar inteiro do trabalho todos os dias.
+Cidades brasileiras combinam relevo acidentado, ruas estreitas, asfalto irregular e trânsito intenso de dia e à noite. Uma V9 Max desbloqueada a 48 km/h é rápida para o fluxo urbano — e invisível para quem não espera algo dessa velocidade entre carros. Este capítulo é prático: posicionamento, cruzamentos, chuva, noite e subidas, pensados para rodar e chegar inteiro todos os dias.
 
 ## 22.1 Três princípios que substituem “decorar regra”
 

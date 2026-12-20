@@ -1,13 +1,13 @@
 ---
 title: "Anexo — Voz de proprietários (A.1–A.2)"
 nav_title: "A.1–A.2 Elogios e autonomia real"
-description: "O que é este anexo. Compilação de reclamações recorrentes e soluções práticas relatadas por donos, revisores e consumidores entre setembro e dezembro de…"
-order: 1
+description: "Compilação de relatos recorrentes e soluções práticas de proprietários, revisores e consumidores da V9 Max no uso real."
+order: 3
 ---
 <a id="anexo-voz"></a>
 
 
-> **O que é este anexo.** Compilação de reclamações recorrentes e soluções práticas relatadas por donos, revisores e consumidores entre setembro e dezembro de 2026 (consulta em 19/12/2026): threads do Reddit, comentários do YouTube, reviews independentes/afiliados e Reclame Aqui. O foco é o que costuma dar errado no uso real — não a ficha técnica.
+> **O que é este anexo.** Compilação de reclamações recorrentes e soluções práticas relatadas por donos, revisores e consumidores em fóruns (Reddit), comentários do YouTube, reviews independentes e Reclame Aqui. O foco é o que costuma dar errado no uso real — não a ficha técnica.
 >
 > **Como ler.** `[RELATO]` é fala de proprietário/usuário em fórum ou comentário; não é teste controlado, e lote, peso, terreno, pneu e firmware mudam o resultado. `[DECLARADO]` é informação de review, afiliado ou vendedor. `[NÃO CONFIRMADO]` é indício sem verificação. Use este anexo como **roteiro de perguntas e checklist**, não como laudo da sua unidade.
 >

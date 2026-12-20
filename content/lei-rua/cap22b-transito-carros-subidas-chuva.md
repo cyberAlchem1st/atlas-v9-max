@@ -14,9 +14,9 @@ order: 3
 - **Motociclistas:** eles também filtram entre carros e aparecem rápido pelo ponto cego. Antes de qualquer mudança de faixa, olhe uma vez para o espelho e outra por cima do ombro.
 - **Carros grandes em curva:** caminhão e ônibus precisam de mais espaço do que o espaço que ocupam. Em cruzamento, fique atrás da linha da roda dianteira; não tente atravessar a frente.
 
-## 22.5 Subidas e descidas de Santo André
+## 22.5 Subidas íngremes e descidas longas
 
-Um ganho de 41 m de elevação na volta para casa é o ponto onde a bateria e o freio mais sofrem — e onde o trânsito é mais lento e imprevisível. Trate o relevo como parte da rota.
+Trechos urbanos com aclives fortes e ganho rápido de elevação são o ponto onde a bateria e o freio mais sofrem — e onde o trânsito fica mais lento e imprevisível. Trate o relevo como parte da rota.
 
 ### Subida íngreme
 

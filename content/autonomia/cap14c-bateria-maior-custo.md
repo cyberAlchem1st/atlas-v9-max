@@ -2,7 +2,7 @@
 title: "14. Autonomia — bateria maior, duas baterias e custo"
 nav_title: "14. Bateria maior e custo"
 description: "14.7 Bateria maior: o que cabe e o que muda Antes de comprar 20 Ah ou 30 Ah, responda a cinco perguntas: 1. Espaço: meça o berço (comprimento × largura ×…"
-order: 3
+order: 6
 ---
 <a id="s14-7"></a>
 

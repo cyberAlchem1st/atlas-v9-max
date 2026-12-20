@@ -46,16 +46,16 @@ ok("estimateFlat: calibração 110% aumenta consumo em ~10%", () => {
 });
 
 ok("parseGoogleMapsUrl: link completo extrai pontos", () => {
-  const url = "https://www.google.com.br/maps/dir/-23.6295374,-46.5163/Av.+Dr.+Chucri+Zaidan+-+Vila+Cordeiro,+S%C3%A3o+Paulo+-+SP/@-23.6143675,-46.6906786,12z/data=!3m1!4b1!4m14!4m13!1m1!4e1!1m5!1m1!1s0x94ce50c513357669:0x37c10b3187788594!2m2!1d-46.6987956!2d-23.6211833!2m3!6e1!7e2!8j1797327000!3e3?hl=pt-BR&entry=ttu";
+  const url = "https://www.google.com.br/maps/dir/-23.5874162,-46.6576336/Parque+Villa-Lobos+-+Alto+de+Pinheiros,+S%C3%A3o+Paulo+-+SP/@-23.5672,-46.6906,13z/data=!3m1!4b1!4m10!4m9!1m1!4e1!1m5!1m1!1s0x94ce56dc138906d5:0x52f114b3159b38df!2m2!1d-46.7235776!2d-23.5469581!3e1?hl=pt-BR";
   const parsed = C.parseGoogleMapsUrl(url);
   assert.ok(Array.isArray(parsed.points) && parsed.points.length >= 2, "pontos insuficientes");
-  assert.ok(parsed.points[0].raw.includes("-23.6295374"), "origem=" + parsed.points[0].raw);
-  assert.ok(parsed.points[parsed.points.length - 1].raw.includes("Chucri") || parsed.points[parsed.points.length - 1].lat != null, "destino=" + JSON.stringify(parsed.points[parsed.points.length - 1]));
+  assert.ok(parsed.points[0].raw.includes("-23.5874162"), "origem=" + parsed.points[0].raw);
+  assert.ok(parsed.points[parsed.points.length - 1].raw.includes("Villa-Lobos") || parsed.points[parsed.points.length - 1].lat != null, "destino=" + JSON.stringify(parsed.points[parsed.points.length - 1]));
 });
 
 ok("parseCoordPair: aceita par decimal", () => {
-  const c = C.parseCoordPair("-23.6295374,-46.5163");
-  assert.ok(c && Math.abs(c.lat + 23.6295374) < 1e-6 && Math.abs(c.lon + 46.5163) < 1e-6);
+  const c = C.parseCoordPair("-23.5874162,-46.6576336");
+  assert.ok(c && Math.abs(c.lat + 23.5874162) < 1e-6 && Math.abs(c.lon + 46.6576336) < 1e-6);
   assert.strictEqual(C.parseCoordPair("texto qualquer"), null);
 });
 

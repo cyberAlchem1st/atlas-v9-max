@@ -2,7 +2,7 @@
 title: "14. Autonomia — protocolo, mitos e hardware"
 nav_title: "14. Protocolo, mitos e hardware"
 description: "14.4 Protocolo de máxima autonomia Para um trajeto longo na sua V9 Max desbloqueada, siga esta sequência: 1. Prepare a bike: 22 PSI no asfalto, corrente…"
-order: 2
+order: 5
 ---
 ## 14.4 Protocolo de máxima autonomia
 

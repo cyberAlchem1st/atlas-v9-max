@@ -16,7 +16,7 @@ order: 4
 >
 > Para 48 km/h, use capacete certificado e preso pelo queixo. Um capacete solto ou de bike comum protege pouco em impacto a essa velocidade. Substitua após qualquer impacto direto.
 
-## 22.9 Check do trajeto casa ↔ trabalho
+## 22.9 Check do trajeto diário
 
 - **Antes de virar rotina:** faça o trajeto num domingo de manhã e depois no horário em que você realmente vai sair. Anote os 3 piores pontos (buraco, cruzamento sem visada, trecho de descida) e o desvio de cada um.
 - **De noite, repita o trajeto:** iluminação mudada ou trecho sem lampião exige outra rota e velocidade menor.

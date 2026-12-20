@@ -2,7 +2,7 @@
 title: "14. Autonomia — Wh/km, medição e alavancas"
 nav_title: "14. Wh/km, medição e alavancas"
 description: "Autonomia não é um número mágico do anúncio: é energia dividida por consumo. Você pode aumentar a energia (bateria maior) ou reduzir o consumo…"
-order: 1
+order: 4
 ---
 <a id="cap14"></a>
 

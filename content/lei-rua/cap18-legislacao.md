@@ -74,7 +74,7 @@ A V9 Max já traz farol de LED, setas e espelho esquerdo. Confirme a **campainha
 
 ## 18.6 Cuidados de equipamento no dia a dia
 
-Para posicionamento na via, cruzamentos, chuva, noite e o trajeto casa ↔ trabalho, veja o [capítulo 22](cap22a-transito-principios-vias.md#cap22).
+Para posicionamento na via, cruzamentos, chuva, noite e deslocamento diário, veja o [capítulo 22](cap22a-transito-principios-vias.md#cap22).
 
 - **Capacete:** use sempre. O CTB (art. 54) exige capacete de motociclista com viseira ou óculos de proteção (e óculos para condutor e passageiro em motocicleta, motoneta, ciclomotor e triciclo); para 48 km/h, prefira modelo com proteção de queixo e certificação adequada (INMETRO é recomendável).
 - **Freios:** disco hidráulico; teste antes de sair e troque pastilha antes do metal.

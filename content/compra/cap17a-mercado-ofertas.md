@@ -27,7 +27,7 @@ Ela se posiciona como uma **fat bike elétrica urbana de 1000 W**, com bateria r
 | **Street S 1000 W** | 1000 W · duas baterias | ~80–100 km | R\$ 7.907 | Proposta de longa distância; confirme se as duas vêm inclusas |
 | **GT73 Pro** | 3000 W de pico · 60 V 18 Ah dupla (2.160 Wh) | 140 km punho / até 270 km PAS ideal [DECLARADO] | R\$ 12.599 | Moto elétrica off-road; acima de ciclomotor (fora do limite de 50 km/h); velocidade máxima [NÃO CONFIRMADO] |
 
-Preços e especificações consultados em 19/12/2026 em anúncios do Mercado Livre, páginas oficiais e comparativos independentes. Variam por cupom, região e disponibilidade; `[DECLARADO]` = informado pelo vendedor/fabricante, não medido. Confira antes de comprar.
+Preços e especificações de referência em anúncios de varejo, páginas oficiais e comparativos independentes. Variam por cupom, região e disponibilidade; `[DECLARADO]` = informado pelo vendedor/fabricante, não medido. Confira antes de comprar.
 
 > **Número de folheto não é teste**
 >
@@ -37,7 +37,7 @@ Preços e especificações consultados em 19/12/2026 em anúncios do Mercado Liv
 
 ## 17.2.1 Upgrades no estilo V9 Max: bateria única, subida e qualidade
 
-Para o seu objetivo — manter o estilo *fat/dirt*, mais autonomia e força em subidas íngremes, freios hidráulicos e suspensão de qualidade —, o levantamento de mercado de dezembro/2026 destaca as opções abaixo. Marcadores: `[DECLARADO]` = especificação de vendedor/fabricante; `[NÃO CONFIRMADO]` = divergência ou ausência de fonte confiável. Preços e disponibilidade podem ter mudado; confirme antes de comprar.
+Para quem busca manter o estilo *fat/dirt* com mais autonomia, força em subidas íngremes, freios hidráulicos e suspensão robusta, o mercado brasileiro destaca as opções abaixo. Marcadores: `[DECLARADO]` = especificação de vendedor/fabricante; `[NÃO CONFIRMADO]` = divergência ou ausência de fonte confiável. Preços e disponibilidade variam; confirme antes de comprar.
 
 | Modelo | Bateria / motor | Freio e suspensão | Leitura crítica |
 |----|----|----|----|

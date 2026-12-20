@@ -13,7 +13,7 @@ order: 1
 
 ## Como usar
 
-1. **Rota:** cole a URL completa do Google Maps no formato `google.com/maps/dir/ORIGEM/DESTINO/...` ou preencha origem e destino com coordenadas (`-23.6295,-46.5163`) ou endereço. Links curtos `maps.app.goo.gl` não abrem no navegador — abra no Google Maps e copie a URL completa.
+1. **Rota:** cole a URL completa do Google Maps no formato `google.com/maps/dir/ORIGEM/DESTINO/...` ou preencha origem e destino com coordenadas (`-23.5614,-46.6559`) ou endereço. Links curtos `maps.app.goo.gl` não abrem no navegador — abra no Google Maps e copie a URL completa.
 2. **Várias rotas:** clique em **Adicionar rota** para somar ida, volta ou trajetos diferentes na mesma conta. O resultado mostra cada rota e o total.
 3. **Tempo do Google Maps:** se quiser, informe o tempo que o Google mostra no **modo bicicleta convencional**. O simulador usa esse tempo para calibrar o tempo da e-bike; sem ele, mostra a estimativa do modelo.
 4. **Bike:** comece pelo preset da V9 Max e ajuste bateria (V × Ah × quantidade), potência, velocidade máxima, marchas, PAS/pedalada, terreno, aro, pesos e paradas. Use **Avançado** para vento, temperatura, saúde da bateria, reserva e calibração.
@@ -56,4 +56,4 @@ O padrão usa ciclista de 75 kg, bike de 46 kg, asfalto, 20″, 1000 W, 48 km/h 
 - [Autonomia — bateria maior e custo](../autonomia/cap14c-bateria-maior-custo.md)
 - [Bateria — tensão, BMS, carga e carregador](../bike/cap11a-bateria-tensao-carga.md)
 
-<p class="fineprint">Roteamento: OpenStreetMap contributors / FOSSGIS OSRM. Elevação: Open-Meteo. Geocodificação: Photon (Komoot) e Nominatim (OpenStreetMap). Dados do guia: V9 Max com painel H6C-2, versão 2.3 (19/12/2026).</p>
+<p class="fineprint">Roteamento: OpenStreetMap contributors / FOSSGIS OSRM. Elevação: Open-Meteo. Geocodificação: Photon (Komoot) e Nominatim (OpenStreetMap). Parâmetros de referência: Nova V9 Max com painel H6C-2.</p>
