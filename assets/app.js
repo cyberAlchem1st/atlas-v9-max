@@ -132,29 +132,87 @@
   // ---------------------------------------------------------------------
   // sidebar e pager
   // ---------------------------------------------------------------------
+  const SIDEBAR_STORAGE_KEY = "atlas-sidebar-open";
+  const DEFAULT_OPEN_GROUPS = new Set(["inicio", "painel", "autonomia-pratica"]);
+
+  function loadOpenGroups() {
+    try {
+      const raw = localStorage.getItem(SIDEBAR_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) return new Set(parsed);
+      }
+    } catch (e) {}
+    return new Set(DEFAULT_OPEN_GROUPS);
+  }
+
+  function saveOpenGroups() {
+    try {
+      const openIds = $$("details.sidebar-group[open]", sidebarNav).map((d) => d.dataset.groupId).filter(Boolean);
+      localStorage.setItem(SIDEBAR_STORAGE_KEY, JSON.stringify(openIds));
+    } catch (e) {}
+  }
+
   function buildSidebar() {
     const home = pageById.get(DATA.home);
-    let html = "";
+    const sim = pageById.get("autonomia-pratica/simulador");
+    const openGroups = loadOpenGroups();
+    let html = '<div class="sidebar-quick">';
     if (home) {
-      html += `<div class="sidebar-group"><p class="sidebar-group-title">Abertura</p><ul class="sidebar-list"><li><a href="#/" data-page-id="${esc(home.id)}">${esc(home.nav_title || "Início")}</a></li></ul></div>`;
+      html += `<a class="sidebar-quick-link" href="#/" data-page-id="${esc(home.id)}">
+        <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8.5L9 3l6.5 5.5"/><path d="M4.5 7.5V15h9V7.5"/></svg>
+        <span>${esc(home.nav_title || "Início")}</span>
+      </a>`;
     }
+    if (sim) {
+      html += `<a class="sidebar-quick-link sidebar-quick-accent" href="#/${esc(sim.id)}" data-page-id="${esc(sim.id)}">
+        <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5l3.5-4 3 2.5L15 5"/><circle cx="15" cy="5" r="1.4"/></svg>
+        <span>Simulador</span>
+      </a>`;
+    }
+    html += "</div>";
     for (const g of DATA.groups) {
-      html += `<div class="sidebar-group"><p class="sidebar-group-title">${esc(g.title)}</p><ul class="sidebar-list">`;
+      const isOpen = openGroups.has(g.id) ? " open" : "";
+      html += `<details class="sidebar-group" data-group-id="${esc(g.id)}"${isOpen}>
+        <summary class="sidebar-group-toggle">
+          <span class="sidebar-group-label">${esc(g.title)}</span>
+          <span class="sidebar-group-meta">
+            <span class="sidebar-group-count">${g.pages.length}</span>
+            <svg class="sidebar-chevron" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4l4 4-4 4"/></svg>
+          </span>
+        </summary>
+        <ul class="sidebar-list">`;
       for (const p of g.pages) {
         html += `<li><a href="#/${esc(p.id)}" data-page-id="${esc(p.id)}">${esc(p.title)}</a></li>`;
       }
-      html += "</ul></div>";
+      html += "</ul></details>";
     }
     sidebarNav.innerHTML = html;
+    $$("details.sidebar-group", sidebarNav).forEach((det) => {
+      det.addEventListener("toggle", saveOpenGroups);
+    });
   }
 
   function updateSidebarActive(id) {
+    let activeLink = null;
     $$("a[data-page-id]", sidebarNav).forEach((a) => {
       const active = a.dataset.pageId === id;
       a.classList.toggle("is-active", active);
-      if (active) a.setAttribute("aria-current", "page");
-      else a.removeAttribute("aria-current");
+      if (active) {
+        a.setAttribute("aria-current", "page");
+        if (!activeLink || a.closest(".sidebar-list")) activeLink = a;
+        const parentGroup = a.closest("details.sidebar-group");
+        if (parentGroup && !parentGroup.open) {
+          parentGroup.open = true;
+          saveOpenGroups();
+        }
+      } else {
+        a.removeAttribute("aria-current");
+      }
     });
+    if (activeLink && typeof activeLink.scrollIntoView === "function") {
+      try { activeLink.scrollIntoView({ block: "nearest" }); } catch (e) {}
+    }
   }
 
   function closeSidebar() {
@@ -215,7 +273,7 @@
     state.currentPage = page;
     updateSidebarActive(page.id);
     closeSidebar();
-    document.title = (page.home ? "Atlas V9 Max — guia de campo, painel H6C-2 e autonomia" : page.title + " · Atlas V9 Max");
+    document.title = (page.home ? "Atlas V9 Max — guia técnico, painel H6C-2 e autonomia" : page.title + " · Atlas V9 Max");
     loadingEl.hidden = false;
     contentEl.setAttribute("aria-busy", "true");
     try {
@@ -260,10 +318,9 @@
     const showDesc = shouldShowDescription(page, body);
     const header = page.home ? "" : `
       <header class="page-header">
-        <p class="page-breadcrumb"><span>${esc(page.group || "Guia")}</span> / ${esc(page.title)}</p>
+        <p class="page-breadcrumb"><a href="#/">Início</a><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-group">${esc(page.group || "Guia")}</span></p>
         <h1 class="page-title">${esc(page.title)}</h1>
         ${showDesc ? `<p class="page-description">${esc(page.description)}</p>` : ""}
-        <p class="page-meta">Guia V9 Max v${esc(DATA.guideVersion)} · ${esc(DATA.generated)} · edição independente</p>
       </header>`;
 
     contentEl.innerHTML = header + bodyHtml;
@@ -404,12 +461,12 @@
       startOnLoad: false,
       securityLevel: "loose",
       theme: mermaidTheme(),
-      fontFamily: "'Courier Prime', 'Courier New', monospace",
+      fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
       flowchart: { htmlLabels: true, curve: "basis" },
       sequence: { useMaxWidth: true },
       themeVariables: theme() === "dark"
-        ? { primaryColor: "#1a1a21", primaryTextColor: "#f2f0f3", primaryBorderColor: "#ff5c8f", lineColor: "#b9b3c4", secondaryColor: "#15151b", tertiaryColor: "#101014", background: "#101014", mainBkg: "#15151b", nodeBorder: "#ff5c8f", clusterBkg: "#121218", clusterBorder: "#3d3a47", titleColor: "#f2f0f3", edgeLabelBackground: "#101014" }
-        : { primaryColor: "#ffffff", primaryTextColor: "#111113", primaryBorderColor: "#111113", lineColor: "#44444c", secondaryColor: "#f2f2f3", tertiaryColor: "#fafafa", background: "#ffffff", mainBkg: "#fafafa", nodeBorder: "#111113", clusterBkg: "#f5f5f6", clusterBorder: "#bdbdc7", titleColor: "#111113", edgeLabelBackground: "#ffffff" },
+        ? { primaryColor: "#171a21", primaryTextColor: "#f3f4f6", primaryBorderColor: "#ff4f8b", lineColor: "#a1a8b8", secondaryColor: "#12141a", tertiaryColor: "#0c0d10", background: "#12141a", mainBkg: "#171a21", nodeBorder: "#ff4f8b", clusterBkg: "#13151b", clusterBorder: "#2d3240", titleColor: "#f3f4f6", edgeLabelBackground: "#12141a" }
+        : { primaryColor: "#ffffff", primaryTextColor: "#111318", primaryBorderColor: "#111318", lineColor: "#4b5563", secondaryColor: "#f3f4f7", tertiaryColor: "#fbfbfc", background: "#ffffff", mainBkg: "#ffffff", nodeBorder: "#111318", clusterBkg: "#f6f7f9", clusterBorder: "#d1d5db", titleColor: "#111318", edgeLabelBackground: "#ffffff" },
     });
   }
 
@@ -878,7 +935,7 @@
   // ---------------------------------------------------------------------
   function updateThemeMeta() {
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme() === "dark" ? "#0b0b0d" : "#ffffff");
+    if (meta) meta.setAttribute("content", theme() === "dark" ? "#0c0d10" : "#fbfbfc");
   }
   $("#theme-toggle").addEventListener("click", () => {
     const next = theme() === "dark" ? "light" : "dark";
